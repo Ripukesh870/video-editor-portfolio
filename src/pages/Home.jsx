@@ -53,6 +53,7 @@ import Portfolio from '../sections/Portfolio';
 import Contact from '../sections/Contact';
 import Skills from '../sections/Skills';
 import Education from '../sections/Education.jsx';
+import Services from "../sections/Services";
 
 
 function Home() {
@@ -62,10 +63,10 @@ function Home() {
 
       <main>
         <Hero />
-    
-
-        <Portfolio/>
+       
         <About/>
+        <Services />
+        <Portfolio/>
         <Education />
         <Skills />
         <Contact />
