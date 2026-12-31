@@ -283,6 +283,8 @@ import Home from './pages/Home';
 import NotFound from './pages/NotFound';
 import './App.css';
 // import Services from "./sections/Services";
+import AdminLogin from './admin/pages/AdminLogin';
+import AdminDashboard from './admin/pages/AdminDashboard';
 
 
 function App() {
@@ -290,7 +292,10 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/admin/login" element={<AdminLogin />} />
+        <Route path="/admin/dashboard" element={<AdminDashboard />} />
         <Route path="*" element={<NotFound />} />
+        
       </Routes>
     </BrowserRouter>
   );

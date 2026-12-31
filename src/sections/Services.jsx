@@ -71,34 +71,48 @@ const services = [
     youtubeUrl: "https://youtu.be/eYOwNe_b2Hg?si=9MazpPzeyqs_oKke",
   },
 
-{
-  id: 7,
-  title: "AI Video Editing",
-  category: "AI VIDEO CREATION",
-  price: "₹499+",
-  description:
-    "Creative AI-powered videos with cinematic effects, AI transitions, image-to-video animation and stunning visual storytelling.",
-  features: [
-    "AI Video Generation",
-    "Cinematic AI Effects",
-    "Image-to-Video Animation"
-  ],
-  youtubeUrl: "https://www.youtube.com/watch?v=YOUR_AI_VIDEO_ID",
-},
-{
-  id: 8,
-  title: "Invitation & Event Videos",
-  category: "SPECIAL EVENTS",
-  price: "₹799+",
-  description:
-    "Beautiful customized invitation videos for weddings, birthdays, mundan ceremonies, anniversaries and special occasions.",
-  features: [
-    "Wedding & Birthday Invitations",
-    "Mundan & Anniversary Videos",
-    "Custom Names, Photos & Music"
-  ],
-  youtubeUrl: "https://www.youtube.com/watch?v=YOUR_INVITATION_VIDEO_ID",
-},
+  {
+    id: 7,
+    title: "AI Video Editing",
+    category: "AI VIDEO CREATION",
+    price: "₹499+",
+    description:
+      "Creative AI-powered videos with cinematic effects, AI transitions, image-to-video animation and stunning visual storytelling.",
+    features: [
+      "AI Video Generation",
+      "Cinematic AI Effects",
+      "Image-to-Video Animation"
+    ],
+    youtubeUrl: "https://youtu.be/JY7UM43Fa4Y",
+  },
+  {
+    id: 8,
+    title: "Invitation & Event Videos",
+    category: "SPECIAL EVENTS",
+    price: "₹799+",
+    description:
+      "Beautiful customized invitation videos for weddings, birthdays, mundan ceremonies, anniversaries and special occasions.",
+    features: [
+      "Wedding & Birthday Invitations",
+      "Mundan & Anniversary Videos",
+      "Custom Names, Photos & Music"
+    ],
+    youtubeUrl: "https://youtu.be/YSD8pWp_xCw",
+  },
+  {
+    id: 9,
+    title: "Banking Cyber Fraud Awareness Video",
+    category: "NEWS & AWARENESS",
+    price: "₹599+",
+    description:
+      "Professional animated and informational videos covering banking cyber fraud, online scams, digital payment security and cyber crime awareness. Perfect for news channels, awareness campaigns and social media platforms.",
+    features: [
+      "Banking & Cyber Fraud Awareness",
+      "News & Informational Videos",
+      "Custom Editing, Voiceover & Animation"
+    ],
+    youtubeUrl: "https://youtube.com/shorts/3fA4BFM9t6I?si=obsvPzT1n9GThTvA",
+  },
 
 ];
 

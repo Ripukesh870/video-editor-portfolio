@@ -50,7 +50,14 @@ const projects = [
     image: '',
     videoUrl: 'https://youtu.be/tZtYMqvXNU8?si=4a1L-SxIEppE9_jt',
   },
-
+  {
+   id: 9,
+    title: "Banking Cyber Fraud Awareness Video",
+    category: "NEWS & AWARENESS",
+    description: "Informative videos on cyber fraud, banking scams and online security awareness.",
+    image:'',
+    videoUrl: "https://youtube.com/shorts/3fA4BFM9t6I?si=obsvPzT1n9GThTvA",
+  }
 
 ];
 
